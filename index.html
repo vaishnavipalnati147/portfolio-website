@@ -2,414 +2,489 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
-    <!-- Internal CSS Requirement -->
-    <style>
-        html{
-            scroll-behavior:smooth;
-        }
-    </style>
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Palnati Vaishnavi | Portfolio</title>
 
-    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header id="home">
+    <!-- Header -->
+    <header id="home">
 
-    <!-- Inline CSS Requirement -->
-    <h1 style="letter-spacing:2px;">
-        Palnati Vaishnavi
-    </h1>
+        <h1>Palnati Vaishnavi</h1>
 
-    <p>
-        CSE Student | Full Stack Intern | AWS Learner
-    </p>
+        <p>
+            CSE Student | Full Stack Developer | AWS Cloud Enthusiast
+        </p>
 
-    <img src="images/pic.jpg"
-         alt="Profile Photo"
-         class="profile-pic">
+        <img src="images/pic.jpg"
+             alt="Palnati Vaishnavi"
+             class="profile-pic">
 
-    <button onclick="toggleTheme()">
-        Toggle Dark Mode
-    </button>
+        <br>
 
-</header>
+        <a href="resume.pdf"
+           download
+           class="resume-btn">
+            📄 Download Resume
+        </a>
 
+        <br><br>
 
-<nav>
+        <button onclick="toggleTheme()">
+            Toggle Dark Mode
+        </button>
 
-    <a href="#home">Home</a>
-
-    <a href="#about">About</a>
-
-    <a href="#skills">Skills</a>
-
-    <a href="#projects">Projects</a>
-
-    <a href="#internships">Training</a>
-
-    <a href="#education">Education</a>
-
-    <a href="#achievements">Achievements</a>
-
-    <a href="#contact">Contact</a>
-
-</nav>
+    </header>
 
 
-<section id="about">
+    <!-- Navigation -->
 
-    <h2>About Me</h2>
+    <nav>
 
-    <article>
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#training">Training</a>
+
+        <a href="#education">Education</a>
+
+        <a href="#achievements">Achievements</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
 
         <p>
             Motivated and enthusiastic Computer Science and Engineering student
-            with a strong interest in software development, problem-solving,
-            and emerging technologies. Seeking opportunities to apply technical
-            skills, gain practical experience, and contribute to organizational
-            growth while continuously enhancing my knowledge and professional abilities.
+            with a strong interest in software development, cloud technologies,
+            problem-solving, and emerging technologies.
+
+            Seeking opportunities to apply technical skills, gain practical
+            experience, and contribute to organizational growth while
+            continuously enhancing my knowledge and professional abilities.
         </p>
 
-    </article>
-
-</section>
+    </section>
 
 
-<section id="skills">
+    <!-- Skills -->
 
-    <h2>Skills</h2>
+    <section id="skills">
 
-    <div class="skills-grid">
+        <h2>Skills</h2>
 
-        <div>Java</div>
-        <div>C</div>
-        <div>Python</div>
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>JavaScript</div>
-        <div>AWS EC2</div>
-        <div>AWS S3</div>
-        <div>Data Structures</div>
-        <div>OOP</div>
+        <div class="skills-grid">
 
-    </div>
+            <div>Java</div>
 
-</section>
+            <div>C</div>
+
+            <div>Python</div>
+
+            <div>HTML</div>
+
+            <div>CSS</div>
+
+            <div>JavaScript</div>
+
+            <div>AWS EC2</div>
+
+            <div>AWS S3</div>
+
+            <div>Data Structures</div>
+
+            <div>OOP</div>
+
+        </div>
+
+    </section>
 
 
-<section id="projects">
+    <!-- Projects -->
 
-    <h2>Projects</h2>
+    <section id="projects">
 
-    <article class="card">
-        <h3>Hotstar Clone Deployment</h3>
+        <h2>Projects</h2>
+
+
+        <div class="card">
+
+            <h3>Hotstar Clone Deployment</h3>
+
+            <p>
+                Deployed a web application on Apache Tomcat and automated
+                CI/CD using Jenkins.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>VPC Peering Setup</h3>
+
+            <p>
+                Established secure VPC communication and configured routing
+                for private networking.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Restaurant Menu Web App</h3>
+
+            <p>
+                Built a responsive UI using HTML, CSS, and JavaScript.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                Developed and deployed a responsive portfolio website.
+            </p>
+
+            <a href="https://vaishnavipalnati147.github.io/portfolio-website/"
+               target="_blank">
+                🌐 Live Demo
+            </a>
+
+            |
+
+            <a href="https://github.com/vaishnavipalnati147/portfolio-website"
+               target="_blank">
+                💻 Source Code
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Internship -->
+
+    <section id="training">
+
+        <h2>Internship / Training</h2>
+
+        <div class="card">
+
+            <h3>Full Stack Intern – EduSkills</h3>
+
+            <p>
+                Built web applications and improved frontend-backend
+                integration skills.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>AWS Training – HCL GUVI</h3>
+
+            <p>
+                Learned EC2, S3, and cloud deployment concepts.
+            </p>
+
+        </div>
+
+    </section>
+        <!-- Education -->
+
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                    <th>Score</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>B.Tech – Computer Science and Engineering</td>
+                    <td>MITS, Madanapalle</td>
+                    <td>2024 – Present</td>
+                    <td>CGPA: 9.08</td>
+                </tr>
+
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Narayana Junior College</td>
+                    <td>2022 – 2024</td>
+                    <td>94.7%</td>
+                </tr>
+
+                <tr>
+                    <td>SSC</td>
+                    <td>Vowel High School</td>
+                    <td>2022</td>
+                    <td>95.33%</td>
+                </tr>
+
+            </tbody>
+
+            <tfoot>
+
+                <tr>
+                    <td colspan="4">
+                        Academic Excellence
+                    </td>
+                </tr>
+
+            </tfoot>
+
+        </table>
+
+    </section>
+
+
+    <!-- Achievements -->
+
+    <section id="achievements">
+
+        <h2>Achievements</h2>
+
+        <ul>
+
+            <li>
+                Winner in Maths & Science Expo
+            </li>
+
+            <li>
+                Member of Anchors Club
+            </li>
+
+            <li>
+                Member of Kaizen Club
+            </li>
+
+            <li>
+                Anchored University Events
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- Languages -->
+
+    <section id="languages">
+
+        <h2>Languages</h2>
+
+        <ul>
+
+            <li>Telugu (Native)</li>
+
+            <li>English (Fluent)</li>
+
+            <li>Japanese (Beginner)</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- Multimedia -->
+
+    <section id="multimedia">
+
+        <h2>Audio Introduction</h2>
+
+        <audio controls>
+
+            <source src="audio/intro.mp3"
+                    type="audio/mpeg">
+
+            Your browser does not support audio.
+
+        </audio>
+
+
+        <h2>Featured Learning Video</h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/nu_pCVPKzTk"
+            title="Full Stack Development"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+
+    <!-- College Location -->
+
+    <section id="location">
+
+        <h2>My College Location</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Madanapalle+Institute+of+Technology+and+Science&output=embed"
+            width="100%"
+            height="300"
+            style="border:0;"
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
 
         <p>
-            Deployed a web application on Apache Tomcat and automated CI/CD
-            using Jenkins.
+
+            📧 Email:
+            <a href="mailto:vaishnavipalnati147@gmail.com">
+
+                vaishnavipalnati147@gmail.com
+
+            </a>
+
         </p>
-    </article>
 
-
-    <article class="card">
-        <h3>VPC Peering Setup</h3>
 
         <p>
-            Established secure VPC communication and configured routing.
+
+            💻 GitHub:
+            <a href="https://github.com/vaishnavipalnati147"
+               target="_blank">
+
+                github.com/vaishnavipalnati147
+
+            </a>
+
         </p>
-    </article>
 
-
-    <article class="card">
-        <h3>Restaurant Menu Web App</h3>
 
         <p>
-            Built a responsive UI using HTML, CSS and JavaScript.
+
+            🔗 LinkedIn:
+            <a href="https://www.linkedin.com/in/vaishnavi-palnati-54906832b/"
+               target="_blank">
+
+                View LinkedIn Profile
+
+            </a>
+
         </p>
-    </article>
 
 
-    <article class="card">
-        <h3>Portfolio Website</h3>
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required>
+
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required>
+
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject"
+                required>
+
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Write your message..."
+                required>
+            </textarea>
+
+
+            <button type="submit">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
 
         <p>
-            Developed and hosted a personal portfolio website.
+
+            © 2026 Palnati Vaishnavi. All Rights Reserved.
+
         </p>
-    </article>
-
-</section>
-
-
-<section id="internships">
-
-    <h2>Internship / Training</h2>
-
-    <article class="card">
-
-        <h3>Full Stack Intern – EduSkills</h3>
 
         <p>
-            Built web applications and improved frontend-backend integration skills.
+
+            <a href="https://github.com/vaishnavipalnati147/portfolio-website"
+               target="_blank">
+
+                GitHub Repository
+
+            </a>
+
+            |
+
+            <a href="https://www.linkedin.com/in/vaishnavi-palnati-54906832b/"
+               target="_blank">
+
+                LinkedIn
+
+            </a>
+
         </p>
 
-    </article>
+    </footer>
 
 
-    <article class="card">
-
-        <h3>AWS Training – HCL GUVI</h3>
-
-        <p>
-            Learned EC2, S3 and cloud deployment concepts.
-        </p>
-
-    </article>
-
-</section>
-
-
-<section id="education">
-
-    <h2>Education</h2>
-
-    <table>
-
-        <thead>
-
-            <tr>
-                <th>Qualification</th>
-                <th>Institute</th>
-                <th>Score</th>
-            </tr>
-
-        </thead>
-
-
-        <tbody>
-
-            <tr>
-                <td>B.Tech CSE</td>
-                <td>MITS, Madanapalle</td>
-                <td>CGPA 9.08</td>
-            </tr>
-
-            <tr>
-                <td>Intermediate</td>
-                <td>Narayana Junior College</td>
-                <td>94.7%</td>
-            </tr>
-
-            <tr>
-                <td>SSC</td>
-                <td>Vowel High School</td>
-                <td>95.33%</td>
-            </tr>
-
-        </tbody>
-
-
-        <tfoot>
-
-            <tr>
-                <td colspan="3">
-                    Academic Excellence
-                </td>
-            </tr>
-
-        </tfoot>
-
-    </table>
-
-</section>
-
-
-<section id="achievements">
-
-    <h2>Achievements</h2>
-
-    <ul>
-
-        <li>Smart India Hackathon 2025 – National Level</li>
-
-        <li>Member of Anchors Club</li>
-
-        <li>Member of Kaizen Club</li>
-
-        <li>Winner in Maths & Science Expo</li>
-
-    </ul>
-
-</section>
-
-
-<section id="languages">
-
-    <h2>Languages</h2>
-
-    <ul>
-
-        <li>Telugu (Native)</li>
-
-        <li>English (Fluent)</li>
-
-        <li>Japanese (Beginner)</li>
-
-    </ul>
-
-</section>
-
-
-<section id="multimedia">
-
-    <h2>Audio Introduction</h2>
-
-    <audio controls>
-
-        <source src="audio/intro.mp3"
-                type="audio/mpeg">
-
-    </audio>
-
-
-   <h2>Featured Learning Video</h2>
-
-<iframe
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed/nu_pCVPKzTk"
-    title="Full Stack Development"
-    frameborder="0"
-    allowfullscreen>
-</iframe>
-</section>
-
-
-<section id="location">
-
-    <h2>My College Location</h2>
-
-    <iframe
-        src="https://www.google.com/maps?q=Madanapalle+Institute+of+Technology+and+Science&output=embed"
-        width="100%"
-        height="300"
-        style="border:0;"
-        loading="lazy">
-    </iframe>
-
-</section>
-
-
-<section id="contact">
-
-    <h2>Contact Me</h2>
-
-    <p>
-        Phone: 7288922955
-    </p>
-
-    <p>
-        Email: vaishnavipalnati147@gmail.com
-    </p>
-
-    <p>
-        GitHub:
-        <a href="https://github.com/vaishnavipalnati147"
-           target="_blank">
-           Click Here
-        </a>
-    </p>
-
-    <p>
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/vaishnavi-palnati-54906832b/"
-           target="_blank">
-           Click Here
-        </a>
-    </p>
-
-
-    <form id="contactForm">
-
-        <input
-            type="text"
-            id="name"
-            placeholder="Enter Name"
-            required>
-
-
-        <input
-            type="email"
-            id="email"
-            placeholder="Enter Email"
-            required>
-
-
-        <select>
-
-            <option>Student</option>
-
-            <option>Recruiter</option>
-
-            <option>Collaborator</option>
-
-        </select>
-
-
-        <textarea
-            placeholder="Enter Message"
-            required>
-        </textarea>
-
-
-        <label>
-            <input type="radio"
-                   name="gender">
-
-            Male
-        </label>
-
-
-        <label>
-            <input type="radio"
-                   name="gender">
-
-            Female
-        </label>
-
-
-        <label>
-            <input type="checkbox">
-
-            Subscribe to Newsletter
-        </label>
-
-
-        <button type="submit">
-            Submit
-        </button>
-
-    </form>
-
-</section>
-
-
-<footer>
-
-    <p>
-        © 2026 Palnati Vaishnavi. All Rights Reserved.
-    </p>
-
-</footer>
-
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
+
 </html>

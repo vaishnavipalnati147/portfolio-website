@@ -1,71 +1,140 @@
-/* Reset */
+/* ===== RESET ===== */
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
-/* Body */
+html{
+    scroll-behavior:smooth;
+}
+
+
+/* ===== BODY ===== */
+
 body{
-    font-family:Arial,sans-serif;
-    line-height:1.6;
+    font-family:Arial, sans-serif;
+    line-height:1.7;
     background:#f5f7fa;
     color:#333;
 }
 
-/* Dark Mode */
+
+/* ===== DARK MODE ===== */
+
 body.dark{
     background:#121212;
     color:white;
 }
 
-/* Header */
+
+/* ===== HEADER ===== */
+
 header{
     text-align:center;
-    padding:40px 20px;
+    padding:50px 20px;
     background:linear-gradient(135deg,#4facfe,#00f2fe);
     color:white;
 }
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+
+/* ===== PROFILE PHOTO ===== */
 
 .profile-pic{
     width:180px;
     height:180px;
     border-radius:50%;
     object-fit:cover;
-    margin:20px 0;
+    margin:25px 0;
     border:5px solid white;
-    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
 }
 
-/* Buttons */
-button{
-    padding:10px 20px;
-    border:none;
-    border-radius:8px;
-    cursor:pointer;
-    background:#333;
+
+/* ===== RESUME BUTTON ===== */
+
+.resume-btn{
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:#222;
+
     color:white;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+    background:#444;
+
+    transform:translateY(-3px);
+}
+
+
+/* ===== BUTTONS ===== */
+
+button{
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:#222;
+
+    color:white;
+
     transition:0.3s;
 }
 
 button:hover{
-    transform:scale(1.05);
-    background:#555;
+    background:#444;
+
+    transform:translateY(-3px);
 }
 
-/* Navigation - Flexbox */
+
+/* ===== NAVIGATION ===== */
+
 nav{
     display:flex;
+
     justify-content:center;
+
     flex-wrap:wrap;
-    gap:20px;
+
+    gap:25px;
+
     background:#222;
+
     padding:15px;
 }
 
 nav a{
     color:white;
+
     text-decoration:none;
+
+    font-weight:bold;
+
     transition:0.3s;
 }
 
@@ -73,44 +142,75 @@ nav a:hover{
     color:#00f2fe;
 }
 
-/* Sections */
+
+/* ===== SECTIONS ===== */
+
 section{
-    padding:40px 20px;
+    padding:50px 25px;
+
     animation:fadeIn 1s ease;
 }
 
 section h2{
-    margin-bottom:20px;
     text-align:center;
+
+    margin-bottom:30px;
+
+    color:#4facfe;
 }
 
-/* Skills - Grid */
+section p{
+    max-width:900px;
+
+    margin:auto;
+}
+
+
+/* ===== SKILLS GRID ===== */
+
 .skills-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(150px,1fr));
+
     gap:20px;
 }
 
 .skills-grid div{
     background:white;
+
     padding:20px;
+
     text-align:center;
-    border-radius:10px;
+
+    border-radius:12px;
+
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
     transition:0.3s;
+
+    font-weight:bold;
 }
 
 .skills-grid div:hover{
     transform:translateY(-5px);
 }
 
-/* Project Cards */
+
+/* ===== CARDS ===== */
+
 .card{
     background:white;
+
+    padding:25px;
+
     margin:20px 0;
-    padding:20px;
-    border-radius:12px;
+
+    border-radius:15px;
+
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
     transition:0.3s;
 }
 
@@ -118,21 +218,39 @@ section h2{
     transform:translateY(-5px);
 }
 
-/* Table */
+.card h3{
+    color:#4facfe;
+
+    margin-bottom:10px;
+}
+
+.card a{
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+
+/* ===== TABLE ===== */
+
 table{
     width:100%;
+
     border-collapse:collapse;
 }
 
 th{
     background:#4facfe;
+
     color:white;
 }
 
 th,
 td{
     border:1px solid #ccc;
+
     padding:12px;
+
     text-align:center;
 }
 
@@ -140,48 +258,91 @@ tfoot{
     font-weight:bold;
 }
 
-/* Lists */
+
+/* ===== LISTS ===== */
+
 ul{
-    margin-left:30px;
+    max-width:700px;
+
+    margin:auto;
+
+    padding-left:30px;
 }
 
-/* Audio & Video */
-audio,
-video{
+ul li{
+    margin:12px 0;
+}
+
+
+/* ===== AUDIO ===== */
+
+audio{
     display:block;
-    margin:20px auto;
+
+    margin:25px auto;
 }
 
-/* Contact Form */
+
+/* ===== IFRAMES ===== */
+
+iframe{
+    display:block;
+
+    margin:25px auto;
+
+    max-width:100%;
+}
+
+
+/* ===== CONTACT ===== */
+
 form{
     max-width:600px;
-    margin:auto;
+
+    margin:30px auto;
+
     display:flex;
+
     flex-direction:column;
+
     gap:15px;
 }
 
 input,
-select,
 textarea{
     padding:12px;
+
     border:1px solid #ccc;
-    border-radius:8px;
+
+    border-radius:10px;
 }
 
 textarea{
     resize:vertical;
 }
 
-/* Footer */
+
+/* ===== FOOTER ===== */
+
 footer{
     text-align:center;
-    padding:20px;
+
+    padding:25px;
+
     background:#222;
+
     color:white;
 }
 
-/* Links */
+footer a{
+    color:#00f2fe;
+
+    text-decoration:none;
+}
+
+
+/* ===== LINKS ===== */
+
 a{
     color:#0077cc;
 }
@@ -190,66 +351,84 @@ a:hover{
     color:#005999;
 }
 
-/* Animation */
+
+/* ===== ANIMATION ===== */
+
 @keyframes fadeIn{
+
     from{
         opacity:0;
+
         transform:translateY(20px);
     }
 
     to{
         opacity:1;
+
         transform:translateY(0);
     }
+
 }
 
-/* Responsive Design */
+
+/* ===== RESPONSIVE ===== */
+
 @media(max-width:768px){
+
+    header h1{
+        font-size:2.2rem;
+    }
 
     nav{
         flex-direction:column;
+
         align-items:center;
     }
 
     .profile-pic{
         width:140px;
-        height:140px;
-    }
 
-    video{
-        width:100%;
+        height:140px;
     }
 
     iframe{
         height:250px;
     }
+
 }
-/* Dark mode fixes */
-body.dark .skills-grid div,
-body.dark .card {
-    background: #2c2c2c;
-    color: white;
+
+
+/* ===== DARK MODE FIXES ===== */
+
+body.dark nav,
+body.dark footer{
+    background:#111;
+}
+
+body.dark .card,
+body.dark .skills-grid div{
+    background:#2c2c2c;
+
+    color:white;
 }
 
 body.dark table,
 body.dark th,
-body.dark td {
-    color: white;
-    border-color: #666;
+body.dark td{
+    color:white;
+
+    border-color:#666;
 }
 
 body.dark input,
-body.dark select,
-body.dark textarea {
-    background: #2c2c2c;
-    color: white;
-    border: 1px solid #666;
+body.dark textarea{
+    background:#2c2c2c;
+
+    color:white;
+
+    border:1px solid #666;
 }
 
-body.dark nav {
-    background: #111;
-}
-
-body.dark footer {
-    background: #111;
+body.dark a{
+    color:#4facfe;
 }
