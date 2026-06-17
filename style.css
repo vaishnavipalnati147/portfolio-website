@@ -1,0 +1,255 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Dark Mode */
+body.dark{
+    background:#121212;
+    color:white;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    color:white;
+}
+
+.profile-pic{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:20px 0;
+    border:5px solid white;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#333;
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:#555;
+}
+
+/* Navigation - Flexbox */
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    background:#222;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00f2fe;
+}
+
+/* Sections */
+section{
+    padding:40px 20px;
+    animation:fadeIn 1s ease;
+}
+
+section h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* Skills - Grid */
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.skills-grid div{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.skills-grid div:hover{
+    transform:translateY(-5px);
+}
+
+/* Project Cards */
+.card{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#4facfe;
+    color:white;
+}
+
+th,
+td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+tfoot{
+    font-weight:bold;
+}
+
+/* Lists */
+ul{
+    margin-left:30px;
+}
+
+/* Audio & Video */
+audio,
+video{
+    display:block;
+    margin:20px auto;
+}
+
+/* Contact Form */
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+select,
+textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
+
+/* Links */
+a{
+    color:#0077cc;
+}
+
+a:hover{
+    color:#005999;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .profile-pic{
+        width:140px;
+        height:140px;
+    }
+
+    video{
+        width:100%;
+    }
+
+    iframe{
+        height:250px;
+    }
+}
+/* Dark mode fixes */
+body.dark .skills-grid div,
+body.dark .card {
+    background: #2c2c2c;
+    color: white;
+}
+
+body.dark table,
+body.dark th,
+body.dark td {
+    color: white;
+    border-color: #666;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background: #2c2c2c;
+    color: white;
+    border: 1px solid #666;
+}
+
+body.dark nav {
+    background: #111;
+}
+
+body.dark footer {
+    background: #111;
+}
